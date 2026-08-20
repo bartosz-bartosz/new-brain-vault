@@ -1,0 +1,22 @@
+# Obsidian: per-person config. Everyone configures their own copy — see README.md.
+# When a shared plugin set is wanted, commit .obsidian/ but keep the churn files ignored:
+#   .obsidian/workspace.json, .obsidian/workspace-mobile.json, .obsidian/cache
+.obsidian/
+.trash/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Tooling, if any ever lands here
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Claude Code per-machine state (.claude/skills/ IS committed — it is part of the vault)
+.claude/settings.local.json
+.claude/settings.local.json.tmp.*
