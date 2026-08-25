@@ -1,10 +1,10 @@
 ---
-name: new-vault
+name: new-brain-vault
 description: Creates a new atomic-note knowledge-base vault — the six-folder layout, the conventions, the three working skills and the note templates — for a project, a small department, a few-person team or one person working alone. TRIGGER when someone asks for a new knowledge base, a new vault, a knowledge vault for a project or team, wants to set conventions up for a folder of notes that has none, wants an existing pile of notes turned into a proper vault, or names this skill. Also trigger when someone has just copied or split a folder of notes out of somewhere else and wants it made into a real vault. SKIP when the vault already exists and the request is to add knowledge to it (that belongs to ingest), to answer a question from it (ask), or to check hand edits (review); and skip for a personal Obsidian vault built around daily notes, journals and tasks — that is a different template with a different spine.
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash
 ---
 
-# /new-vault — scaffold an atomic knowledge-base vault
+# /new-brain-vault — scaffold an atomic knowledge-base vault
 
 Builds a vault of the shape described in `reference/universal-truths.md`: six fixed folders, atomic notes flat with type carried by tag, structure that grows only by adding an index, and four skills that read from it, write to it, check what was edited by hand, and sweep it periodically for drift. The first three are deliberately bounded — they read only what they are working on — which is what keeps them usable at scale and what the fourth exists to compensate for.
 
